@@ -1,0 +1,1 @@
+# Masaryk-University---Bachelor-Thesis---Political-Trust-
